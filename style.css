@@ -1,0 +1,18 @@
+.carousel-indicators [data-bs-target] {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background-color: gray;
+    }
+
+    .carousel-indicators .active {
+      background-color: orange;
+    }
+     textarea::placeholder {
+    padding-top:3em ;
+    padding-left: 1em;
+  }
+
+ 
+  
+  
