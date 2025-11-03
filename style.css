@@ -3,6 +3,9 @@
       height: 12px;
       border-radius: 50%;
       background-color: gray;
+      position: relative; 
+      top: 10px; 
+      
     }
 
     .carousel-indicators .active {
@@ -13,6 +16,17 @@
     padding-left: 1em;
   }
 
- 
+
+
+ .carousel-item {
+  height: 350px; /* Or whatever fixed height you need */
+  /* Optional: set overflow to hidden if content might exceed the height */
+  overflow: hidden; 
+}
+.carousel-item img {
+  /* Ensure images fill the space correctly */
+  object-fit: cover; 
+}
+
   
   
