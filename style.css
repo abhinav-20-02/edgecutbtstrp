@@ -19,12 +19,13 @@
 
 
  .carousel-item {
-  height: 350px; /* Or whatever fixed height you need */
+  height: auto; /* Or whatever fixed height you need */
   overflow: hidden; 
 }
-.carousel-item img {
-  /* Ensure images fill the space correctly */
-  object-fit: cover; 
+.card:hover {
+  transform: scale(1.02);
+  transition: 0.3s ease;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.15);
 }
 
   
