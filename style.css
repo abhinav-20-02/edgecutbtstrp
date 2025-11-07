@@ -20,7 +20,6 @@
 
  .carousel-item {
   height: 350px; /* Or whatever fixed height you need */
-  /* Optional: set overflow to hidden if content might exceed the height */
   overflow: hidden; 
 }
 .carousel-item img {
